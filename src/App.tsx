@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { AuthProvider } from "@/hooks/useAuth";
 import { ThemeProvider } from "@/hooks/useTheme";
@@ -55,7 +55,16 @@ export default function App() {
             <CurrencyProvider>
               <PageViewTracker />
               <Routes>
-                <Route path="/" element={<Navigate to="/events" replace />} />
+                <Route
+                  path="/"
+                  element={
+                    <iframe
+                      src="/heza/index.html"
+                      title="Heza Ticketing website"
+                      style={{ position: "fixed", inset: 0, width: "100%", height: "100%", border: 0 }}
+                    />
+                  }
+                />
                 <Route path="/auth" element={<Auth />} />
                 <Route path="/reset-password" element={<ResetPassword />} />
                 <Route path="/events" element={<EventsIndex />} />

@@ -1,0 +1,91 @@
+/* Heza Ticketing overrides — small additions on top of the template styles */
+html { scroll-behavior: smooth; }
+section[id], div[id="partners"] { scroll-margin-top: 90px; }
+
+/* Logo */
+.header-logo .logo { height: 76px; width: auto; }
+.preloader-inner img { height: 80px; width: auto; }
+.mobile-logo .logo, .footer-logo .logo, .sidemenu-content .footer-logo img { height: 84px; width: auto; }
+
+/* Partner logos */
+.partners-title { margin-bottom: 35px; }
+.partner-logo {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    height: 120px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.partner-logo img { max-height: 80px; max-width: 100%; width: auto; object-fit: contain; }
+.partner-logo .partner-name {
+    font-family: var(--title-font);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--title-color);
+    letter-spacing: 0.02em;
+}
+.partner-logo .partner-name small { display: block; font-size: 12px; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--body-color); margin-top: 6px; }
+
+/* About image */
+.img-box2 > img { border-radius: 20px; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+
+/* How it works icons */
+.feature-style2 .feature-icon i { color: var(--white-color); font-size: 30px; transition: all 0.3s ease-in-out; position: relative; }
+.feature-style2:hover .feature-icon i { color: var(--theme-color); }
+.how-it-works { padding-top: 0; }
+.how-it-works .title-area { margin-bottom: 45px; }
+
+/* Event poster cards */
+.event-style2 .event-img .img { width: 100%; object-position: center top; }
+.event-style2 .event-img > a { display: block; }
+.events-more { text-align: center; margin-top: 50px; }
+
+/* Organizer panel */
+.form-style1 .organizer-list { list-style: none; padding: 0; margin: 0 0 30px; text-align: left; }
+.form-style1 .organizer-list li { color: var(--white-color); padding: 9px 0; display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+.form-style1 .organizer-list li i { margin-top: 5px; }
+.form-style1 .organizer-note { color: var(--white-color); margin: 18px 0 0; }
+.form-style1 .organizer-note a { color: var(--white-color); text-decoration: underline; }
+.video-content .organizer-text { color: var(--white-color); max-width: 520px; margin-top: 18px; }
+
+/* Feature cards + gallery images keep one proportion */
+.service-style2 .service-img img { width: 100%; aspect-ratio: 308 / 390; object-fit: cover; }
+.gallery-style1 .gallery-thumb img { width: 100%; height: auto; }
+
+/* Contact */
+.contact-media { margin-bottom: 30px; }
+.contact-media .media-body { flex: 1; min-width: 0; }
+.contact-media__info { word-break: break-word; }
+
+/* Footer call to action */
+.newsletter-form2 .cta-btns { display: flex; gap: 15px; flex-wrap: wrap; }
+
+/* About badge sits on the photo's corner instead of covering it */
+.img-box2 .card-style2 { top: auto; left: auto; right: -15px; bottom: -15px; transform: none; }
+@media (max-width: 575px) { .img-box2 .card-style2 { right: 0; bottom: -20px; } }
+
+/* Equal-height step cards */
+.how-it-works .slick-track { display: flex; }
+.how-it-works .slick-slide { height: auto; float: none; }
+.how-it-works .slick-slide > div, .how-it-works .feature-style2 { height: 100%; }
+
+/* Footer call-to-action buttons sit side by side */
+.newsletter-form2 .cta-btns .vs-btn { position: static; transform: none; height: auto; margin: 0; }
+
+@media (max-width: 575px) {
+    .partner-logo { height: 96px; padding: 14px; }
+    .partner-logo img { max-height: 62px; }
+    .partner-logo .partner-name { font-size: 17px; }
+    .header-logo .logo { height: 60px; }
+}
+.newsletter-form2 .cta-btns .vs-btn { background-color: var(--white-color); color: var(--title-color); padding: 20px 34px; }
+.newsletter-form2 .cta-btns .vs-btn:hover { color: var(--white-color); }
+
+/* Keep event time and venue clear of the date badge */
+.events-slide2 .event-content .event-meta { padding-right: 105px; }
+.events-slide2 .event-content .event-meta ul { row-gap: 4px; }
+@media (max-width: 991px) { .img-box2 .card-style2 { right: 10px; bottom: 10px; } }
+@media (max-width: 991px) { .about .img-box2 { margin-bottom: 35px; } }
